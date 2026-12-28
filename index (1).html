@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Asociación de Criminalística Forense de Chile. La evidencia merece rigor.">
+<meta name="theme-color" content="#071b33">
+<title>ACRIMFOR Chile | Asociación de Criminalística Forense</title>
+<style>
+:root{--navy:#071b33;--blue:#102c4b;--gold:#d5ad59;--ink:#142235;--muted:#5c6a79;--pale:#f3f6fa;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}a{color:inherit;text-decoration:none}
+.top{height:5px;background:linear-gradient(90deg,#9b783b,var(--gold),#f4dda0,var(--gold))}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:30;box-shadow:0 5px 20px #00101f55}
+.header-inner{max-width:1240px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}.logo{width:62px;height:62px;flex:none}.brand-name{font-family:Georgia,serif;font-weight:bold;letter-spacing:1.1px;font-size:21px;line-height:1.15}.brand-sub{font-size:10px;letter-spacing:1.2px;color:#d9e1e9;margin-top:5px}
+nav{display:flex;align-items:center;gap:21px}nav a{font-size:12px;color:#e8edf3;white-space:nowrap}nav a:hover{color:var(--gold)}
+.menu{display:none;background:transparent;border:1px solid #ffffff66;color:white;padding:8px 12px;border-radius:4px;font-size:20px}
+.hero{min-height:570px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#06172beF 0%,#071b33d9 42%,#071b3350 100%),url('https://images.unsplash.com/photo-1581093458791-9d42e3c6f4c4?auto=format&fit=crop&w=1900&q=85') center/cover}
+.hero-inner{max-width:1200px;width:100%;margin:auto;padding:90px 26px}.kicker{color:var(--gold);font-weight:bold;text-transform:uppercase;letter-spacing:2.5px;font-size:12px}
+h1{font: bold clamp(38px,5vw,66px)/1.07 Georgia,serif;max-width:760px;margin:18px 0}.hero p{font-size:18px;color:#e2eaf1;max-width:620px}
+.btn{display:inline-block;padding:12px 20px;border:1px solid var(--gold);border-radius:3px;font-weight:bold;font-size:13px;margin:12px 10px 0 0}.btn.gold{background:var(--gold);color:#0b1c30}.btn.light{color:white}
+.section{padding:78px 24px}.wrap{max-width:1140px;margin:auto}.heading{text-align:center;max-width:760px;margin:0 auto 40px}.heading .kicker{color:#98712f}.heading h2{font: bold 34px/1.2 Georgia,serif;color:var(--navy);margin:10px 0}.heading p{color:var(--muted);margin:0}
+.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}.intro h3{font: bold 27px Georgia,serif;color:var(--navy);margin:0 0 15px}.intro p{color:var(--muted)}
+.photo-frame{min-height:340px;border:7px solid white;box-shadow:0 12px 35px #0b20301c;background:url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1000&q=85') center/cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.stat{padding:16px;background:var(--pale);border-left:3px solid var(--gold)}.stat b{display:block;color:var(--navy);font: bold 17px Georgia,serif}.stat span{font-size:12px;color:var(--muted)}
+.dark{background:var(--navy);color:white}.dark .heading h2{color:white}.dark .heading p{color:#c5d0db}.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.area{padding:25px;background:#102b48;border:1px solid #ffffff1a;border-top:3px solid var(--gold);min-height:190px}.area .ico{font-size:25px;color:var(--gold)}.area h3{font: bold 19px Georgia,serif;margin:10px 0}.area p{font-size:13px;color:#c5d0db;margin:0}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{border:1px solid #e0e6ec;background:white;box-shadow:0 8px 25px #14283a0b}.card img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:21px}.tag{color:#98712f;text-transform:uppercase;letter-spacing:1.2px;font-size:10px;font-weight:bold}.card h3{font: bold 20px Georgia,serif;color:var(--navy);margin:8px 0}.card p{font-size:13px;color:var(--muted);margin:0}
+.publications{display:grid;grid-template-columns:1fr 1fr;gap:16px}.publication{background:#f3f6f9;padding:22px;border-left:4px solid var(--gold)}.publication h3{margin:0 0 6px;color:var(--navy);font: bold 18px Georgia,serif}.publication p{margin:0;color:var(--muted);font-size:13px}
+.join{background:linear-gradient(120deg,#0b2745,#173d60);color:white;text-align:center}.join h2{font: bold 32px Georgia,serif;margin:0 0 10px}.join p{color:#d4dee7;max-width:720px;margin:0 auto 18px}
+footer{background:#041326;color:#c8d2dc;padding:35px 24px 18px}.foot{max-width:1140px;margin:auto;display:flex;justify-content:space-between;gap:25px;align-items:center}.foot-brand{font:italic bold 24px Georgia,serif;color:white}.foot small{color:#aab8c5}.foot-bottom{max-width:1140px;margin:24px auto 0;border-top:1px solid #ffffff24;padding-top:14px;font-size:11px;display:flex;justify-content:space-between;gap:10px}
+@media(max-width:900px){nav{display:none;position:absolute;top:88px;left:0;right:0;background:var(--navy);padding:22px;flex-direction:column;align-items:flex-start;gap:17px}nav.show{display:flex}.menu{display:block}.intro{grid-template-columns:1fr}.photo-frame{min-height:280px}.areas{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.brand-name{font-size:16px}.brand-sub{font-size:8px}.logo{width:49px;height:49px}.hero{min-height:510px}.hero-inner{padding:70px 22px}.hero p{font-size:16px}.section{padding:58px 18px}.areas,.news,.publications,.stats{grid-template-columns:1fr}.foot,.foot-bottom{flex-direction:column;align-items:flex-start}.heading h2{font-size:29px}}
+</style>
+</head>
+<body>
+<div class="top"></div>
+<header><div class="header-inner">
+<a class="brand" href="#inicio" aria-label="ACRIMFOR Chile">
+<svg class="logo" viewBox="0 0 100 100" role="img" aria-label="Logotipo geométrico ACF">
+<path d="M50 5 91 28 91 72 50 95 9 72 9 28Z" fill="none" stroke="#c9a45b" stroke-width="2.5"/>
+<path d="M50 15 81 32 81 68 50 85 19 68 19 32Z" fill="#102b49" stroke="#c9a45b" stroke-width="1"/>
+<g fill="none" stroke="#f0d99d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 34 50 23 70 34 70 66 50 77 30 66Z"/>
+<path d="M30 34 50 50 70 34M50 50V77M30 66 50 50 70 66"/>
+</g>
+<circle cx="30" cy="34" r="4" fill="#c9a45b"/><circle cx="70" cy="34" r="4" fill="#c9a45b"/>
+<circle cx="30" cy="66" r="4" fill="#c9a45b"/><circle cx="70" cy="66" r="4" fill="#c9a45b"/>
+<circle cx="50" cy="50" r="5" fill="#c9a45b"/>
+<text x="50" y="91" text-anchor="middle" font-size="8" font-family="Arial" font-weight="bold" letter-spacing="1.4" fill="#f0d99e">ACF</text>
+</svg>
+<div><div class="brand-name">ACRIMFOR CHILE</div><div class="brand-sub">ASOCIACIÓN DE CRIMINALÍSTICA FORENSE</div></div>
+</a>
+<button class="menu" id="menu" aria-label="Abrir menú">☰</button>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#asociacion">La Asociación</a><a href="#areas">Especialidades</a><a href="#noticias">Noticias</a><a href="#publicaciones">Publicaciones</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-inner">
+<div class="kicker">La evidencia merece rigor.</div>
+<h1>Por una justicia basada en la evidencia científica.</h1>
+<p>Asociación de Criminalística Forense de Chile: un espacio de colaboración, desarrollo técnico y difusión del conocimiento en las ciencias criminalísticas y forenses.</p>
+<a class="btn gold" href="#asociacion">Conoce la Asociación →</a><a class="btn light" href="#publicaciones">Publicaciones científicas</a>
+</div></section>
+<section class="section" id="asociacion"><div class="wrap">
+<div class="heading"><div class="kicker">Quiénes somos</div><h2>La Asociación</h2><p>Una instancia de encuentro y colaboración en torno a las ciencias criminalísticas y forenses.</p></div>
+<div class="intro"><div><h3>Conocimiento especializado al servicio de la sociedad</h3>
+<p>La Asociación de Criminalística Forense de Chile promueve el intercambio de conocimientos, la colaboración profesional y la difusión de materias vinculadas a la criminalística y las ciencias forenses.</p>
+<p>Este sitio institucional reúne información de la organización, sus áreas de interés, actividades y publicaciones.</p>
+<div class="stats"><div class="stat"><b>Criminalística</b><span>Conocimiento técnico</span></div><div class="stat"><b>Colaboración</b><span>Vinculación profesional</span></div><div class="stat"><b>Difusión</b><span>Desarrollo académico</span></div></div>
+<p><small><b>Estado institucional:</b> constitución en tramitación.</small></p></div><div class="photo-frame" role="img" aria-label="Profesional trabajando en un entorno institucional"></div></div>
+</div></section>
+<section class="section dark" id="areas"><div class="wrap"><div class="heading"><div class="kicker">Ámbitos de interés</div><h2>Áreas de especialización</h2><p>Materias para el estudio, la actualización y el intercambio técnico.</p></div>
+<div class="areas">
+<article class="area"><div class="ico">⌕</div><h3>Criminalística</h3><p>Metodologías de observación, análisis e interpretación técnico-científica de indicios.</p></article>
+<article class="area"><div class="ico">✍</div><h3>Documentología y caligrafía</h3><p>Estudio técnico de documentos, manuscritos, firmas y elementos documentales.</p></article>
+<article class="area"><div class="ico">◎</div><h3>Investigación forense</h3><p>Análisis de antecedentes, procedimientos y buenas prácticas en el ámbito forense.</p></article>
+<article class="area"><div class="ico">⌘</div><h3>Ciencias forenses</h3><p>Intercambio interdisciplinario de conocimientos y experiencias especializadas.</p></article>
+<article class="area"><div class="ico">▤</div><h3>Formación y difusión</h3><p>Promoción de actividades académicas, seminarios y actualización profesional.</p></article>
+<article class="area"><div class="ico">＋</div><h3>Vinculación profesional</h3><p>Colaboración y redes de contacto entre profesionales y entidades afines.</p></article>
+</div></div></section>
+<section class="section" id="noticias"><div class="wrap"><div class="heading"><div class="kicker">Actualidad</div><h2>Noticias y actividades</h2><p>Espacio destinado a comunicados, seminarios y actividades de la Asociación.</p></div>
+<div class="news">
+<article class="card"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="Auditorio para actividades académicas"><div class="card-body"><div class="tag">Actividades</div><h3>Seminarios y encuentros</h3><p>Publicaremos aquí información sobre jornadas, encuentros y actividades institucionales.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1581093458791-9d42e3c6f4c4?auto=format&fit=crop&w=800&q=80" alt="Trabajo científico y análisis forense"><div class="card-body"><div class="tag">Ciencias forenses</div><h3>Actualidad criminalística</h3><p>Noticias, novedades y contenidos de interés para la comunidad forense.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1455390582262-044c&fit=crop&w=800&q=80" alt="Libros y publicaciones académicas"><div class="card-body"><div class="tag">Comunidad</div><h3>Vinculación profesional</h3><p>Iniciativas de colaboración y participación de profesionales del área.</p></div></article>
+</div></div></section>
+<section class="section" id="publicaciones" style="background:#f3f6f9"><div class="wrap"><div class="heading"><div class="kicker">Biblioteca técnica</div><h2>Publicaciones científicas</h2><p>Un espacio para artículos, investigaciones y documentos de consulta.</p></div>
+<div class="publications"><article class="publication"><h3>Artículos y estudios</h3><p>Sección destinada a publicar trabajos y análisis de interés criminalístico y forense.</p></article><article class="publication"><h3>Documentos técnicos</h3><p>Material académico, ponencias y documentos de actualización profesional.</p></article><article class="publication"><h3>Investigación interdisciplinaria</h3><p>Contribuciones que promuevan el diálogo entre distintas áreas del conocimiento forense.</p></article><article class="publication"><h3>Colaboraciones</h3><p>Próximamente se informará el mecanismo de recepción de artículos y colaboraciones.</p></article></div>
+</div></section>
+<section class="section join" id="contacto"><div class="wrap"><div class="kicker">Contacto institucional</div><h2>Construyamos conocimiento en conjunto</h2><p>Para consultas generales, propuestas de colaboración o comunicaciones institucionales, escríbenos a través del correo oficial de la Asociación.</p><a class="btn gold" href="mailto:contacto@acrimforchile.cl">contacto@acrimforchile.cl</a></div></section>
+</main>
+<footer><div class="foot"><div><div class="foot-brand">ACRIMFOR Chile</div><small>Asociación de Criminalística Forense de Chile</small></div><div><b style="color:#d5ad59">La evidencia merece rigor.</b><br><small>acrimforchile.cl</small></div></div><div class="foot-bottom"><span>© <span id="year"></span> ACRIMFOR Chile. Todos los derechos reservados.</span><span>Contenido institucional sujeto a actualización.</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('show'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
